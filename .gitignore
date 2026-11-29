@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+
+# Test cache
+.pytest_cache/
+
+# Model files
+models/
+*.gguf
+
+# OS files
+.DS_Store
+Thumbs.db
